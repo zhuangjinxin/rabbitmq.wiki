@@ -6,3 +6,4 @@
 * 信道(channel)
 * 交换器(exchange)、队列(queue)
 * 绑定(banding):路由键(routing key)
+* 虚拟主机(vhost)
